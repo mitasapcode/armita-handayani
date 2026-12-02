@@ -146,6 +146,7 @@ footer{text-align:center;padding:26px 0;color:var(--muted);font-size:.85rem}
         <div class="d-flex flex-wrap gap-3 mb-4">
           <a class="btn btn-pink" href="#project">View Projects</a>
           <a class="btn btn-soft" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=armitahandayanisaputri@gmail.com&amp;su=Hello%20Armita" target="_blank" rel="noopener">Contact Me</a>
+          <button class="btn btn-soft" data-cv>View CV</button>
         </div>
         <div class="social d-flex gap-2">
           <a href="https://github.com/mitasapcode" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
@@ -244,6 +245,7 @@ footer{text-align:center;padding:26px 0;color:var(--muted);font-size:.85rem}
       <a class="btn btn-w" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=armitahandayanisaputri@gmail.com&amp;su=Hello%20Armita" target="_blank" rel="noopener">Email</a>
       <a class="btn btn-w" href="https://www.linkedin.com/in/armitahs" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-w" href="https://github.com/mitasapcode" target="_blank" rel="noopener">GitHub</a>
+      <button class="btn btn-w" data-cv>CV</button>
     </div>
   </div>
 </section>
@@ -276,12 +278,12 @@ const projects=[
   github:"https://github.com/rafsanjani23/website-sma-matauli"},
 
  {emoji:"🍰",cat:"Freelance",title:"Dapur Kayra Ordering & Catalog System",metric:"50+ product & customer records",period:"Jul 2025 – Dec 2025",
-  imgs:["dapurkayra.PNG"],
+  imgs:["dapurkayra.png"],
   desc:"Full-stack web application for online product ordering and customer data management for Dapur Kayra.",
   points:["Online ordering workflow and product catalog management","Responsive, user-friendly interface","MySQL schema optimized for faster data retrieval","Worked directly with the client to match brand identity and operational needs"],tech:["Native PHP","MySQL","JavaScript","HTML/CSS"],private:true},
 
  {emoji:"⚙️",cat:"Data Engineering",title:"End-to-End Automated ETL Pipeline",metric:"100,000+ CSV records processed",period:"2024",
-  imgs:["dataengineerendtoend.PNG"],
+  imgs:["dataengineerendtoend.png"],
   desc:"Automated ETL workflow that extracts, transforms, and loads large-scale CSV datasets into OLTP and OLAP databases.",
   points:["Pipeline orchestration with Apache Airflow","Data transformation using Python","Loading into OLTP and OLAP databases with SQL"],tech:["Apache Airflow","Python","SQL","OLTP/OLAP"],
   links:[{label:"Watch Demo on YouTube",url:"https://youtu.be/JQJsR9oA5vk?si=0B9QwZTDfkDFt2WG"}],
@@ -301,7 +303,7 @@ const projects=[
   github:"https://github.com/mitasapcode/absensionline"},
 
  {emoji:"💅",cat:"Academic · LSP Competency",title:"Online Salon Booking & Scheduling Website",metric:"BNSP competency project",period:"2025",
-  imgs:["shaspa.PNG"],
+  imgs:["shaspa.png"],
   desc:"Online reservation web app for a beauty salon with a service catalog and appointment scheduling.",
   points:["Salon profile and service listings","Online reservations and customer schedule management","Interactive location map integration"],tech:["Native PHP","MySQL","JavaScript"],
   github:"https://github.com/mitasapcode/shaspatreatment"}
@@ -346,6 +348,19 @@ document.addEventListener("click",e=>{
     mbody.innerHTML=`<div class="mpad pb-2"><small style="color:var(--pink-d);font-weight:700">${esc(c.sub)}</small><h3 class="mt-1">${esc(c.title)}</h3><p class="mb-0">${esc(c.desc)}</p></div>`+list.map((s,k)=>`<img class="certimg mb-2" src="${esc(s)}" alt="Certificate: ${esc(c.title)} (${k+1} of ${list.length})">`).join("");
     mbody.querySelectorAll(".certimg").forEach(im=>im.onerror=()=>{im.outerHTML=`<div class="ph mb-3">Image not added yet.<br>Save the certificate file as <code>${esc(im.getAttribute("src"))}</code></div>`});
     modal.show();}
+});
+
+/* CV viewer: put cv-armita-en.pdf and cv-armita-id.pdf in the same folder as index.html */
+const CVS={en:{label:"English",file:"Armita Handayani Saputri - B. Inggris.pdf"},id:{label:"Bahasa Indonesia",file:"Armita Handayani Saputri - B. Indonesia.pdf"}};
+function showCV(lang){
+  const cv=CVS[lang];
+  const tabs=Object.keys(CVS).map(k=>`<button class="btn btn-sm ${k===lang?"btn-pink":"btn-soft"}" data-cv-lang="${k}">${CVS[k].label}</button>`).join("");
+  mbody.innerHTML=`<div class="mpad pb-2"><h3>Curriculum Vitae</h3><div class="d-flex flex-wrap gap-2 mt-2">${tabs}</div><div class="d-flex flex-wrap gap-2 mt-3"><a class="btn btn-pink btn-sm" href="${cv.file}" download>Download PDF</a><a class="btn btn-soft btn-sm" href="${cv.file}" target="_blank" rel="noopener">Open in new tab</a></div></div><iframe src="${cv.file}" title="CV Armita Handayani Saputri (${cv.label})" style="width:100%;height:70vh;border:0;display:block"></iframe>`;
+}
+document.addEventListener("click",e=>{
+  const l=e.target.closest("[data-cv-lang]");
+  if(l){showCV(l.dataset.cvLang);return}
+  if(e.target.closest("[data-cv]")){showCV("en");modal.show()}
 });
 
 /* Typing effect in the hero (static text if reduced motion is on) */
