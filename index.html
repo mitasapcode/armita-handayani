@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armita Handayani Saputri | IT & Web Developer</title>
+<meta name="description" content="Portfolio of Armita Handayani Saputri: Web Developer and Data Engineering.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f8;--blush:#fde4ea;--rose:#f6b9c9;--pink:#e07a98;--pink-d:#b8466a;--ink:#4a2a38;--muted:#8a6573;--line:#f3d3dc;
+ --bs-body-font-family:'DM Sans',system-ui,sans-serif;--bs-body-bg:var(--bg);--bs-body-color:var(--ink);--bs-link-color:var(--pink-d)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+h1,h2,h3,h4,.logo{font-family:'Fraunces',Georgia,serif}
+:focus-visible{outline:3px solid var(--pink)!important;outline-offset:3px}
+
+/* Navbar */
+.navbar{background:rgba(255,246,248,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:1.25rem;color:var(--pink-d)!important}
+.nav-link{color:var(--muted)!important;font-weight:500}
+.nav-link:hover{color:var(--pink-d)!important}
+
+/* Buttons */
+.btn-pink{background:linear-gradient(135deg,var(--pink),#ec97b0);color:#fff;border:0;border-radius:999px;padding:.65rem 1.5rem;font-weight:700;box-shadow:0 8px 20px rgba(224,122,152,.35);transition:.2s}
+.btn-pink:hover{color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,122,152,.45)}
+.btn-soft{border:2px solid var(--rose);color:var(--pink-d);border-radius:999px;padding:.6rem 1.4rem;font-weight:700;background:#fff;transition:.2s}
+.btn-soft:hover{background:var(--blush);color:var(--pink-d);border-color:var(--pink)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 80px;background:radial-gradient(circle at 85% 10%,#fdd5e0 0,transparent 45%),radial-gradient(circle at 5% 90%,#ffe9ef 0,transparent 40%)}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.7rem);font-weight:700;line-height:1.12}
+.hero h1 span{background:linear-gradient(120deg,var(--pink-d),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hello{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.88rem;color:var(--muted);margin-bottom:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:#5cc28a;box-shadow:0 0 0 4px rgba(92,194,138,.25)}
+.lead2{color:var(--muted);max-width:520px;font-size:1.05rem}
+.typed{color:var(--pink-d);font-weight:700;border-right:3px solid var(--pink);padding-right:4px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.social a{width:42px;height:42px;border-radius:50%;background:#fff;border:1px solid var(--line);display:inline-grid;place-items:center;color:var(--pink-d);font-weight:700;font-size:.8rem;transition:.2s}
+.social a:hover{background:var(--pink);color:#fff;transform:translateY(-3px)}
+
+.photo-wrap{position:relative;max-width:380px;margin:0 auto}
+.blob{position:absolute;inset:-6% -8% -4% -6%;background:linear-gradient(145deg,var(--rose),#fbd0dc 60%,#fff0f4);border-radius:46% 54% 42% 58%/55% 45% 55% 45%;animation:morph 9s ease-in-out infinite;z-index:0}
+@keyframes morph{50%{border-radius:58% 42% 56% 44%/44% 58% 42% 56%}}
+.photo{position:relative;z-index:1;aspect-ratio:4/5;border-radius:200px 200px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(184,70,106,.25);background:linear-gradient(160deg,#fde4ea,#f6b9c9);display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .init{font-family:'Fraunces',serif;font-size:5rem;color:#fff;font-weight:700}
+.chip{position:absolute;z-index:2;background:#fff;border-radius:14px;padding:8px 14px;font-size:.82rem;font-weight:700;color:var(--pink-d);box-shadow:0 10px 24px rgba(184,70,106,.18);animation:float 5s ease-in-out infinite}
+.chip.a{top:8%;left:-10%}.chip.b{top:44%;right:-12%;animation-delay:-1.6s}.chip.c{bottom:6%;left:-6%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* Sections */
+section{padding:64px 0}
+.alt{background:linear-gradient(var(--blush),var(--bg))}
+.sec-title{font-size:2rem;font-weight:700}
+.sec-title::after{content:"";display:block;width:56px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--pink),var(--rose));margin-top:10px}
+.sec-sub{color:var(--muted);margin:12px 0 28px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;height:100%;transition:.2s}
+.stat:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(224,122,152,.16)}
+.stat b{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--pink-d);display:block}
+.stat span{font-size:.85rem;color:var(--muted)}
+.skill{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;height:100%}
+.skill .ico{width:46px;height:46px;border-radius:14px;background:var(--blush);display:grid;place-items:center;font-size:1.4rem;margin-bottom:12px}
+.tag{display:inline-block;background:var(--blush);color:var(--pink-d);padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:500;margin:0 6px 8px 0}
+
+/* Cards */
+.pcard{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;height:100%;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:.25s;width:100%}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(224,122,152,.2);border-color:var(--rose)}
+.cover{aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#fde4ea,#f6b9c9);display:grid;place-items:center;font-size:2.6rem;position:relative}
+.cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.pcard:hover .cover img{transform:scale(1.06)}
+.cover .count{position:absolute;right:10px;bottom:10px;background:rgba(74,42,56,.65);color:#fff;font-size:.74rem;border-radius:999px;padding:2px 10px}
+.pbody{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pbody .cat{font-size:.8rem;color:var(--pink-d);font-weight:700}
+.pbody h3{font-size:1.1rem;margin:0}
+.pbody p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.metric{align-self:flex-start;background:#e9f6ec;color:#3f7a52;font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.more{font-size:.85rem;font-weight:700;color:var(--pink-d)}
+.ccard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px;display:flex;align-items:center;gap:14px;width:100%;height:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:.25s}
+.ccard:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(224,122,152,.18);border-color:var(--rose)}
+.ccard .ic{flex:none;width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--blush),var(--rose));display:grid;place-items:center;font-size:1.5rem}
+.ccard h3{font-size:1rem;margin:0 0 2px}
+.ccard small{color:var(--muted)}
+
+/* Timeline */
+.tl{border-left:2px solid var(--rose);margin-left:8px;padding-left:28px}
+.job{position:relative;margin-bottom:26px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px}
+.job::before{content:"";position:absolute;left:-39px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--pink);border:4px solid var(--blush)}
+.job .when{font-size:.84rem;color:var(--pink-d);font-weight:700}
+.job h3{font-size:1.12rem;margin:2px 0}
+.job .org{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+.job ul{padding-left:18px;color:var(--muted);font-size:.92rem;margin:0}
+.job li{margin-bottom:3px}
+
+.cta{background:linear-gradient(135deg,#f6b9c9,#e07a98);color:#fff;border-radius:30px;padding:48px 24px;text-align:center}
+.cta h2{font-size:2.1rem}
+.cta .btn-w{background:#fff;color:var(--pink-d);border-radius:999px;padding:.65rem 1.5rem;font-weight:700;border:0;margin:4px}
+.cta .btn-w:hover{background:var(--blush)}
+footer{text-align:center;padding:26px 0;color:var(--muted);font-size:.85rem}
+
+/* Modal */
+.modal-content{border:0;border-radius:24px;overflow:hidden}
+.modal-body{padding:0}
+.btn-close-abs{position:absolute;top:14px;right:14px;z-index:5;width:38px;height:38px;border-radius:50%;border:0;background:#fff;color:var(--pink-d);font-size:1.2rem;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.mpad{padding:24px 28px 28px}
+.mpad h3{font-size:1.5rem}
+.mpad p,.mpad ul{color:var(--muted)}
+.mpad h4{font-size:1rem;margin:16px 0 6px}
+.slide{aspect-ratio:16/9;background:linear-gradient(135deg,#fde4ea,#f6b9c9);display:grid;place-items:center;font-size:3rem;overflow:hidden}
+.slide img{width:100%;height:100%;object-fit:cover}
+.carousel-control-prev-icon,.carousel-control-next-icon{background-color:rgba(184,70,106,.8);border-radius:50%;background-size:50%}
+.carousel-indicators [data-bs-target]{background-color:var(--pink)}
+.certimg{width:100%;display:block}
+.ph{margin:20px 28px 0;border:2px dashed var(--rose);border-radius:16px;padding:34px 16px;text-align:center;color:var(--muted);font-size:.9rem;background:var(--bg)}
+.ph code{background:var(--blush);padding:2px 8px;border-radius:6px;color:var(--pink-d)}
+@media(max-width:991px){.chip.a{left:0}.chip.b{right:0}.chip.c{left:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand logo" href="#top">Armita Portfolio</a>
+    <button class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#nv" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nv">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#project">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+        <li class="nav-item"><a class="btn btn-pink btn-sm ms-lg-2" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <span class="hello"><i class="dot"></i> Open to Work</span>
+        <h1 class="mb-3">Hi, I'm <span>Armita Handayani Saputri</span></h1>
+        <p class="fs-4 mb-3">I'm a <span class="typed" id="typed"></span></p>
+        <p class="lead2 mb-4">Informatics Management graduate from Gunadarma University (GPA 3.67/4.00) specializing in Laravel & PHP web applications and automated ETL data pipelines using Python, Apache Airflow, and PySpark.</p>
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a class="btn btn-pink" href="#project">View Projects</a>
+          <a class="btn btn-soft" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=armitahandayanisaputri@gmail.com&amp;su=Hello%20Armita" target="_blank" rel="noopener">Contact Me</a>
+        </div>
+        <div class="social d-flex gap-2">
+          <a href="https://github.com/mitasapcode" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/armitahs" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=armitahandayanisaputri@gmail.com&amp;su=Hello%20Armita" target="_blank" rel="noopener" aria-label="Email" title="Email">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v.217l-8 4.8-8-4.8V4zm0 1.383v6.634l5.803-3.558L0 5.383zm6.761 4.12L.5 13.262A2 2 0 0 0 2 14h12a2 2 0 0 0 1.5-.738L9.239 9.503 8 10.247l-1.239-.744zM10.197 8.459 16 12.017V5.383l-5.803 3.558z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-5 order-1 order-lg-2">
+        <div class="photo-wrap">
+          <div class="blob"></div>
+          <div class="photo" id="photo"><img src="foto-armita.jpg" alt="Photo of Armita Handayani Saputri"></div>
+          <span class="chip a">Laravel</span>
+          <span class="chip b">Apache Airflow</span>
+          <span class="chip c">BNSP Certified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <h2 class="sec-title">About me</h2>
+        <p class="sec-sub mb-2">I have hands-on experience in Web Development, Data Engineering, and IT Operations through the Kemnaker MagangHub Batch 3 program and MSIB Batch 6 at Celerates. I am experienced in gathering stakeholder requirements, documenting system workflows, and translating business needs into functional digital solutions.</p>
+        <p class="text-body-secondary">Currently seeking opportunities in Data, System Analysis, or Web Development.</p>
+      </div>
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6"><div class="stat"><b>3.67/4.00</b><span>GPA in D3 Informatics Management</span></div></div>
+          <div class="col-6"><div class="stat"><b>100K+</b><span>CSV records processed via automated ETL</span></div></div>
+          <div class="col-6"><div class="stat"><b>150+</b><span>Institutional records validated &amp; integrated</span></div></div>
+          <div class="col-6"><div class="stat"><b>6</b><span>Certifications &amp; training credentials</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="container">
+    <h2 class="sec-title">Technical Skills</h2>
+    <p class="sec-sub">Technologies and tools I use across web development and data workflows.</p>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="skill"><div class="ico">🌐</div><h3 class="h5">Web Development</h3><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">C# / ASP.NET</span></div></div>
+      <div class="col-md-4"><div class="skill"><div class="ico">📊</div><h3 class="h5">Data Engineering &amp; Analytics</h3><span class="tag">Python</span><span class="tag">Apache Airflow</span><span class="tag">PySpark</span><span class="tag">Hive</span><span class="tag">Pentaho PDI</span><span class="tag">Power BI</span></div></div>
+      <div class="col-md-4"><div class="skill"><div class="ico">🛠️</div><h3 class="h5">Database, Networking &amp; Tools</h3><span class="tag">MySQL</span><span class="tag">SQL</span><span class="tag">OLTP / OLAP</span><span class="tag">Git &amp; GitHub</span><span class="tag">Cisco</span><span class="tag">Mikrotik</span><span class="tag">Figma</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <div class="container">
+    <h2 class="sec-title">Projects</h2>
+    <p class="sec-sub">Click any card to view project previews and implementation details.</p>
+    <div class="row g-4" id="projects"></div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="container">
+    <h2 class="sec-title mb-4">Experience</h2>
+    <div class="tl">
+      <div class="job"><span class="when">Dec 2025 – Jun 2026</span><h3>Intern IT &amp; Digital</h3><div class="org">Yayasan Maju Tapian Nauli (MagangHub Kemnaker Batch 3), Central Jakarta</div>
+        <ul><li>Built and deployed the official website for SMAN 1 Matauli Pandan with the development team using Laravel.</li><li>Facilitated stakeholder meetings and documented system requirements and follow-up action items.</li><li>Collected, cleansed, and validated 150+ institutional records prior to system integration.</li></ul></div>
+      <div class="job"><span class="when">Jul 2025 – Dec 2025</span><h3>Full Stack Web Developer (Freelance)</h3><div class="org">Dapur Kayra, Remote</div>
+        <ul><li>Engineered an online ordering and catalog web application using Native PHP and MySQL managing 50+ product and customer records.</li><li>Optimized database schemas and customized UI/UX features to align with client operational needs.</li></ul></div>
+      <div class="job"><span class="when">Feb 2024 – Jun 2024</span><h3>Data Engineering Trainee (MSIB Batch 6)</h3><div class="org">PT. Multi Talenta Group (Celerates), South Jakarta</div>
+        <ul><li>Built automated ETL pipelines using Apache Airflow, PySpark, and Hive.</li><li>Configured SparkSubmitOperator jobs to automate recurring sales data workflows.</li><li>Executed data transformation and integration using Pentaho PDI and SQL.</li></ul></div>
+      <div class="job"><span class="when">Sep 2024 – Jul 2025</span><h3>Public Relations, HIMMI</h3><div class="org">Himpunan Mahasiswa Manajemen Informatika, Universitas Gunadarma</div>
+        <ul><li>Assisted in organizing student events, managed internal and external communications, and served as Master of Ceremony (MC).</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="container">
+    <h2 class="sec-title">Certifications</h2>
+    <p class="sec-sub">Click any card to view the official certificate.</p>
+    <div class="row g-3" id="certs"></div>
+  </div>
+</section>
+
+<section id="contact" class="pt-0">
+  <div class="container">
+    <div class="cta">
+      <h2>Let's Connect</h2>
+      <p class="mb-4">Open to opportunities in Data, System Analysis, and Web Development. Feel free to reach out via email or LinkedIn.</p>
+      <a class="btn btn-w" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=armitahandayanisaputri@gmail.com&amp;su=Hello%20Armita" target="_blank" rel="noopener">Email</a>
+      <a class="btn btn-w" href="https://www.linkedin.com/in/armitahs" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-w" href="https://github.com/mitasapcode" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Armita Handayani Saputri</footer>
+
+<div class="modal fade" id="modal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+    <div class="modal-content">
+      <button class="btn-close-abs" data-bs-dismiss="modal" aria-label="Close">×</button>
+      <div class="modal-body" id="mbody"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+/* ====== DATA: edit here ======
+   Project photos: put the files in the img/ folder and list them in "imgs". More than one photo becomes a slideshow.
+   Website links: fill "links" with {label, url}. Links whose url still contains "ISI-URL" stay hidden.
+   private:true hides the GitHub button (for client projects).
+   github:"url" sets a project-specific repo; otherwise the button links to your GitHub profile. */
+const projects=[
+ {emoji:"🏫",cat:"Internship · Yayasan Maju Tapian Nauli",title:"Official Website of SMAN 1 Matauli Pandan",metric:"150+ institutional records validated",period:"Dec 2025 – Jun 2026",
+  imgs:["finalproject.jpg"],
+  desc:"Collaborated with the development team to build and deploy the official school website using Laravel, from requirement gathering to data validation.",
+  points:["Translated stakeholder requirements into functional web features","Compiled structured meeting minutes documenting user requirements, development progress, and follow-up action items","Collected, cleansed, and validated 150+ institutional records prior to database integration","Organized and structured website content to ensure easy information access and meet institutional standards"],
+  tech:["Laravel","PHP","MySQL","Figma"],
+  links:[{label:"Figma",url:"https://www.figma.com/design/C8V3RyWOoynEZrzosOqJXe/mockup-sman1matauli?node-id=48-138&t=nJF29M4NBQakkN4G-0"},{label:"SMAN 1 MATAULI Pandan",url:"https://sman1matauli.sch.id/"}],
+  github:"https://github.com/rafsanjani23/website-sma-matauli"},
+
+ {emoji:"🍰",cat:"Freelance",title:"Dapur Kayra Ordering & Catalog System",metric:"50+ product & customer records",period:"Jul 2025 – Dec 2025",
+  imgs:["dapurkayra.png"],
+  desc:"Full-stack web application for online product ordering and customer data management for Dapur Kayra.",
+  points:["Online ordering workflow and product catalog management","Responsive, user-friendly interface","MySQL schema optimized for faster data retrieval","Worked directly with the client to match brand identity and operational needs"],tech:["Native PHP","MySQL","JavaScript","HTML/CSS"],private:true},
+
+ {emoji:"⚙️",cat:"Data Engineering",title:"End-to-End Automated ETL Pipeline",metric:"100,000+ CSV records processed",period:"2024",
+  imgs:["dataengineerendtoend.png"],
+  desc:"Automated ETL workflow that extracts, transforms, and loads large-scale CSV datasets into OLTP and OLAP databases.",
+  points:["Pipeline orchestration with Apache Airflow","Data transformation using Python","Loading into OLTP and OLAP databases with SQL"],tech:["Apache Airflow","Python","SQL","OLTP/OLAP"],
+  links:[{label:"Watch Demo on YouTube",url:"https://youtu.be/JQJsR9oA5vk?si=0B9QwZTDfkDFt2WG"}],
+  github:"https://github.com/mitasapcode/dataengineer"},
+
+ {emoji:"🚀",cat:"Data Engineering · Personal Project",title:"Big Data Sales Pipeline Automation",metric:"Automated Spark & Airflow jobs",period:"",
+  imgs:["airflow.jpg"],
+  desc:"Automation of recurring sales data processing to reduce manual effort.",
+  points:["Configured SparkSubmitOperator jobs in Apache Airflow","Data processing with PySpark and Hive","Data integration with Pentaho PDI to produce analysis-ready datasets"],tech:["PySpark","Hive","Pentaho PDI","Airflow"],
+  github:"https://github.com/mitasapcode/retail-sales-etl-pipeline/tree/main/retail-sales-data-pipeline-dua"},
+
+ {emoji:"🧸",cat:"Academic · Final Project",title:"PAUD Attendance & Communication System",metric:"60+ student & teacher records",period:"2025",
+  imgs:["paudweb.jpg"],
+  desc:"Web-based administration platform for an early childhood school, covering attendance and teacher–parent communication.",
+  points:["Role-based admin login","Attendance tracking and student and teacher data management","Teacher–parent communication and activity documentation","School information management"],tech:["PHP","MySQL","HTML5","CSS3"],
+  links:[{label:"View Wireframe",url:"https://ISI-URL-WIREFRAME"}],
+  github:"https://github.com/mitasapcode/absensionline"},
+
+ {emoji:"💅",cat:"Academic · LSP Competency",title:"Online Salon Booking & Scheduling Website",metric:"BNSP competency project",period:"2025",
+  imgs:["shaspa.png"],
+  desc:"Online reservation web app for a beauty salon with a service catalog and appointment scheduling.",
+  points:["Salon profile and service listings","Online reservations and customer schedule management","Interactive location map integration"],tech:["Native PHP","MySQL","JavaScript"],
+  github:"https://github.com/mitasapcode/shaspatreatment"}
+];
+const certs=[
+ {icon:"🎓",title:"BNSP Assistant Web Developer",sub:"LSP BBPVP Bekasi · 2026 · valid until July 2029",imgs:["asisstantwebdev.jpg","nilaibnsp1.jpg"],desc:"Certified competency in Software Development, validating proficiency in web application development, coding implementation, and industry software engineering standards."},
+ {icon:"🏅",title:"MagangHub Batch 3 Certificate",sub:"Ministry of Manpower RI · 2026 · rated Excellent",img:"maganghubsertif.jpg",desc:"Higher Education Graduate Internship Program in IT & Digital, Dec 2025 – Jun 2026, completed with an “Excellent” performance rating."},
+ {icon:"📄",title:"IT & Digital Internship Certificate",sub:"Yayasan Maju Tapian Nauli · 2026",img:"MATAULI.jpg",desc:"Completed an IT & Digital internship with strong performance and professional work ethics."},
+ {icon:"💻",title:"BNSP Junior Web Programmer",sub:"Universitas Gunadarma – LSP · 2025",imgs:["juniorwebprogrammer.jpg","nilai2.jpg"],desc:"Demonstrated competencies in web development, structured programming, UI implementation, debugging, library usage, and code documentation."},
+ {icon:"📊",title:"MSIB Batch 6 Independent Study",sub:"PT Multi Talenta Group (Celerates) · 2024",imgs:["MSIB.jpg"],desc:"Completed the Data Engineering track, February to June 2024."},
+ {icon:"🗂️",title:"Data Entry Operating (DEO) Competency",sub:"Vocational High School · average score 89/100",img:"deosmk.jpg",desc:"Competency assessment covering Microsoft Office skills with an average score of 89/100."}
+];
+
+const $=s=>document.querySelector(s),mbody=$("#mbody"),modal=new bootstrap.Modal("#modal");
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tags=a=>a.map(t=>`<span class="tag">${esc(t)}</span>`).join("");
+
+/* Profile photo: shows initials if the file is missing */
+$("#photo img").onerror=function(){this.parentNode.innerHTML='<span class="init">AH</span>'};
+
+/* Project cards */
+$("#projects").innerHTML=projects.map((p,i)=>`<div class="col-md-6 col-lg-4"><button class="pcard" data-p="${i}">
+ <div class="cover"><img src="${esc(p.imgs[0])}" alt="Preview of ${esc(p.title)}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${p.emoji}'))">${p.imgs.length>1?`<span class="count">${p.imgs.length} photos</span>`:""}</div>
+ <div class="pbody"><span class="cat">${esc(p.cat)}</span><h3>${esc(p.title)}</h3><span class="metric">${esc(p.metric)}</span><p>${esc(p.desc)}</p><div>${tags(p.tech)}</div><span class="more">View details</span></div></button></div>`).join("");
+
+$("#certs").innerHTML=certs.map((c,i)=>`<div class="col-md-6 col-lg-4"><button class="ccard" data-c="${i}"><span class="ic">${c.icon}</span><span><h3>${esc(c.title)}</h3><small>${esc(c.sub)}</small></span></button></div>`).join("");
+
+/* Modal */
+function fallbackImgs(root){root.querySelectorAll("img[data-fb]").forEach(im=>im.onerror=()=>{im.parentNode.innerHTML=im.dataset.fb})}
+document.addEventListener("click",e=>{
+  const pc=e.target.closest("[data-p]"),cc=e.target.closest("[data-c]");
+  if(pc){const p=projects[pc.dataset.p];
+    const slides=p.imgs.map((s,k)=>`<div class="carousel-item ${k?"":"active"}"><div class="slide"><img src="${esc(s)}" alt="Photo ${k+1} of ${esc(p.title)}" data-fb="${p.emoji}"></div></div>`).join("");
+    const multi=p.imgs.length>1;
+    const links=(p.links||[]).filter(l=>l.url&&!l.url.includes("ISI-URL")).map(l=>`<a class="btn btn-pink" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
+    const gh=p.private?"":`<a class="btn btn-soft" href="${esc(p.github||"https://github.com/mitasapcode")}" target="_blank" rel="noopener">GitHub</a>`;
+    mbody.innerHTML=`<div id="car" class="carousel slide">${multi?`<div class="carousel-indicators">${p.imgs.map((_,k)=>`<button type="button" data-bs-target="#car" data-bs-slide-to="${k}" class="${k?"":"active"}" aria-label="Photo ${k+1}"></button>`).join("")}</div>`:""}<div class="carousel-inner">${slides}</div>${multi?`<button class="carousel-control-prev" data-bs-target="#car" data-bs-slide="prev" aria-label="Previous"><span class="carousel-control-prev-icon"></span></button><button class="carousel-control-next" data-bs-target="#car" data-bs-slide="next" aria-label="Next"><span class="carousel-control-next-icon"></span></button>`:""}</div>
+    <div class="mpad"><small style="color:var(--pink-d);font-weight:700">${esc(p.cat)}${p.period?" · "+esc(p.period):""}</small><h3 class="mt-1">${esc(p.title)}</h3><span class="metric">${esc(p.metric)}</span><p class="mt-3">${esc(p.desc)}</p><h4>What I did</h4><ul>${p.points.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h4>Technologies</h4><div>${tags(p.tech)}</div><div class="d-flex flex-wrap gap-2 mt-3">${links}${gh}</div></div>`;
+    fallbackImgs(mbody);modal.show();
+  }else if(cc){const c=certs[cc.dataset.c];
+    const list=c.imgs||[c.img];
+    mbody.innerHTML=`<div class="mpad pb-2"><small style="color:var(--pink-d);font-weight:700">${esc(c.sub)}</small><h3 class="mt-1">${esc(c.title)}</h3><p class="mb-0">${esc(c.desc)}</p></div>`+list.map((s,k)=>`<img class="certimg mb-2" src="${esc(s)}" alt="Certificate: ${esc(c.title)} (${k+1} of ${list.length})">`).join("");
+    mbody.querySelectorAll(".certimg").forEach(im=>im.onerror=()=>{im.outerHTML=`<div class="ph mb-3">Image not added yet.<br>Save the certificate file as <code>${esc(im.getAttribute("src"))}</code></div>`});
+    modal.show();}
+});
+
+/* Typing effect in the hero (static text if reduced motion is on) */
+const words=["Web Developer","Data Engineering Enthusiast","IT & Digital Support"],t=$("#typed");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){t.textContent=words[0]}
+else{let w=0,c=0,del=false;(function tick(){const s=words[w];t.textContent=s.slice(0,c);
+  if(!del&&c===s.length){del=true;return setTimeout(tick,1600)}
+  if(del&&c===0){del=false;w=(w+1)%words.length}
+  c+=del?-1:1;setTimeout(tick,del?40:80)})()}
+</script>
+</body>
+</html>
